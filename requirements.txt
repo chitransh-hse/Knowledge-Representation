@@ -1,0 +1,4 @@
+rdflib>=7.0,<8
+mcp[cli]>=1.26,<2
+google-genai>=1.0
+python-dotenv>=1.0
